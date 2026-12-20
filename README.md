@@ -35,10 +35,17 @@
 ---
 
 ## Key Visualizations
+
 1. ANCOVA Model
-![Ancova Model](images/ancova.png)
+
+   ![Ancova Model](images/ancova.png)
+
 2. Seasonal Interactions Plot
-![Seasonal Interactions](season_interaction.png)
+
+   ![Seasonal Interactions](images/season_interaction.png)
+
 3. GLM Plot
-![GLM](glm.png)
+
+   ![GLM](images/glm.png)
+
 
