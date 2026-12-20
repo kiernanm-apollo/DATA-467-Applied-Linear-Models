@@ -19,7 +19,7 @@
 * **Outcome definitions:**
   * Continuous $\text{PM}_{2.5}$ ($\mu\text{g/m}^3$), plus $\log(\text{PM}_{2.5}+1)$ and Gamma GLM sensitivity checks.
   * Binary exceedance indicator ($\text{PM}_{2.5} > 9.0\,\mu\text{g/m}^3$), with cut-off sensitivity checks at $12$, $15$, $35\,\mu\text{g/m}^3$, and top 10% ($9.9\,\mu\text{g/m}^3$).
-  * Count responses: 108 site-month exceedance counts with $\log(\text{days monitored})$ offset, plus daily rounded $\text{PM}_{2.5}$ for CV RMSE comparison[cite: 4, 5, 8, 9, 10, 13, 14, 15].
+  * Count responses: 108 site-month exceedance counts with $\log(\text{days monitored})$ offset, plus daily rounded $\text{PM}_{2.5}$ for CV RMSE comparison.
 
 ---
 
