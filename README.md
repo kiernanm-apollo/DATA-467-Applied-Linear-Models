@@ -36,11 +36,11 @@
 
 ##Key Visualizations
 1. ANCOVA Model
-![Ancova Model](https://raw.githubusercontent.com/kiernanm-apollo/DATA-467-Applied-Linear-Models/003a3f8ba7580b6b6ffc4fcfcae86f1a4745c97b/images/Ancova.png)
+![Ancova Model](images/ancova.png)
 2. Seasonal Interactions Plot
-![Ancova Model](https://raw.githubusercontent.com/kiernanm-apollo/DATA-467-Applied-Linear-Models/003a3f8ba7580b6b6ffc4fcfcae86f1a4745c97b/images/season_interaction.png)
+![Seasonal Interactions](season_interaction.png)
 3. GLM Plot
-![Ancova Model](https://raw.githubusercontent.com/kiernanm-apollo/DATA-467-Applied-Linear-Models/003a3f8ba7580b6b6ffc4fcfcae86f1a4745c97b/images/glm.png)
+![GLM](glm.png)
 
 
 
