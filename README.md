@@ -35,6 +35,15 @@
 ---
 
 ##Key Visualizations
+1. ANCOVA Model
+![Ancova Model](https://raw.githubusercontent.com/kiernanm-apollo/DATA-467-Applied-Linear-Models/003a3f8ba7580b6b6ffc4fcfcae86f1a4745c97b/images/Ancova.png)
+2. Seasonal Interactions Plot
+![Ancova Model](https://raw.githubusercontent.com/kiernanm-apollo/DATA-467-Applied-Linear-Models/003a3f8ba7580b6b6ffc4fcfcae86f1a4745c97b/images/season_interaction.png)
+3. GLM Plot
+![Ancova Model](https://raw.githubusercontent.com/kiernanm-apollo/DATA-467-Applied-Linear-Models/003a3f8ba7580b6b6ffc4fcfcae86f1a4745c97b/images/glm.png)
+
+
+
 * **Observational & non-random sampling:** Findings indicate association, not causation, across nine non-randomly selected monitors.
 * **Serial dependence & convergence:** Daily residuals show lag-1 autocorrelation (~0.55), inflating nominal precision; the site-month NB model also flagged a non-convergence warning due to sparse rural exceedances.
 * **Missing covariates:** No wind, precipitation, humidity, or wildfire smoke records were included; future work should incorporate weather covariates, expand spatial/temporal coverage, and use mixed or time-series models
