@@ -38,11 +38,11 @@
 
 1. ANCOVA Model
 
-   ![Ancova Model](images/ancova.png)
+   ![Ancova Model](images/Ancova.png)
 
 2. Seasonal Interactions Plot
 
-   ![Seasonal Interactions](images/season_interaction.png)
+   ![Seasonal Interactions](images/season_interactions.png)
 
 3. GLM Plot
 
