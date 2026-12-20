@@ -34,7 +34,7 @@
 
 ---
 
-## Limitations & Next Steps
+##Key Visualizations
 * **Observational & non-random sampling:** Findings indicate association, not causation, across nine non-randomly selected monitors.
 * **Serial dependence & convergence:** Daily residuals show lag-1 autocorrelation (~0.55), inflating nominal precision; the site-month NB model also flagged a non-convergence warning due to sparse rural exceedances.
 * **Missing covariates:** No wind, precipitation, humidity, or wildfire smoke records were included; future work should incorporate weather covariates, expand spatial/temporal coverage, and use mixed or time-series models
